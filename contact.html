@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Me | Stephen Amuzu</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">Stephen.</a>
+
+            <button class="menu-toggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="interests.html">Interests</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+
+                <li>
+                    <button class="theme-toggle"
+                            aria-label="Switch to dark mode">
+                        🌙
+                    </button>
+                </li>
+
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Contact Page -->
+    <main class="contact-page">
+
+        <!-- Page Heading -->
+        <section class="page-heading">
+
+            <p class="greeting">LET'S CONNECT</p>
+
+            <h1>Get in Touch.</h1>
+
+            <p>
+                Have a question, an idea, a project or simply want to connect?
+                I'd be happy to hear from you.
+            </p>
+
+        </section>
+
+
+        <!-- Conversation Desk -->
+        <section class="conversation-desk">
+
+            <!-- Left Introduction Panel -->
+            <div class="conversation-intro">
+
+                <p class="greeting">OPEN FOR CONVERSATION</p>
+
+                <h2>Let's Start a Conversation.</h2>
+
+                <p class="intro-description">
+                    Have an idea, a question, an opportunity or simply
+                    something interesting on your mind? I'd be glad to
+                    hear from you.
+                </p>
+
+                <p class="intro-description">
+                    I'm particularly interested in technology and programming,
+                    project collaboration, business opportunities, academic
+                    conversations, intellectual exchange and interesting ideas.
+                </p>
+
+                <!-- Direct Email -->
+                <div class="direct-email">
+
+                    <h3>Prefer a Direct Email?</h3>
+
+                    <a href="mailto:coffeesteve23@gmail.com">
+                        <i class="fa-solid fa-envelope"
+                           aria-hidden="true"></i>
+
+                        <span>coffeesteve23@gmail.com</span>
+                    </a>
+
+                </div>
+
+                <!-- Social Links -->
+                <div class="social-links">
+
+                    <h3>Find Me Elsewhere</h3>
+
+                    <a href="https://www.linkedin.com/in/stephen-amuzu-3637a8262"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="fa-brands fa-linkedin"
+                           aria-hidden="true"></i>
+
+                        <span>LinkedIn</span>
+
+                    </a>
+
+                    <a href="https://github.com/stephen-prog-del"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="fa-brands fa-github"
+                           aria-hidden="true"></i>
+
+                        <span>GitHub</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Right Form Panel -->
+            <div class="conversation-form-panel">
+
+                <h2>Send Me a Message.</h2>
+
+                <p class="form-description">
+                    Fill in the details below and tell me what's on your mind.
+                </p>
+
+                <!-- Contact Form -->
+                <form id="contact-form" novalidate>
+
+                    <!-- Full Name -->
+                    <div class="form-group">
+
+                        <label for="full-name">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="full-name"
+                            name="fullName"
+                            placeholder="What should I call you?"
+                            required
+                        >
+
+                        <small class="error-message"></small>
+
+                    </div>
+
+                    <!-- Email Address -->
+                    <div class="form-group">
+
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="you@example.com"
+                            required
+                        >
+
+                        <small class="error-message"></small>
+
+                    </div>
+
+                    <!-- Conversation Category -->
+                    <div class="form-group">
+
+                        <label for="category">Conversation Category</label>
+
+                        <select id="category" name="category" required>
+
+                            <option value="" selected disabled>
+                                Select a category
+                            </option>
+
+                            <option value="General Conversation">
+                                General Conversation
+                            </option>
+
+                            <option value="Technology & Programming">
+                                Technology & Programming
+                            </option>
+
+                            <option value="Projects & Collaboration">
+                                Projects & Collaboration
+                            </option>
+
+                            <option value="Business Opportunities">
+                                Business Opportunities
+                            </option>
+
+                            <option value="Academic Discussions">
+                                Academic Discussions
+                            </option>
+
+                            <option value="Ideas & Intellectual Exchange">
+                                Ideas & Intellectual Exchange
+                            </option>
+
+                            <option value="Something Else">
+                                Something Else
+                            </option>
+
+                        </select>
+
+                        <small class="error-message"></small>
+
+                    </div>
+
+                    <!-- Subject -->
+                    <div class="form-group">
+
+                        <label for="subject">Subject</label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            placeholder="Give your message a subject..."
+                            required
+                        >
+
+                        <small class="error-message"></small>
+
+                    </div>
+
+                    <!-- Message -->
+                    <div class="form-group">
+
+                        <label for="message">Your Message</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="6"
+                            placeholder="Tell me what's on your mind. I'd love to hear about it..."
+                            required
+                        ></textarea>
+
+                        <small class="error-message"></small>
+
+                    </div>
+
+                    <!-- Preferred Response Method -->
+                    <div class="form-group">
+
+                        <label for="response-method">
+                            Preferred Response Method
+                            <span>(Optional)</span>
+                        </label>
+
+                        <select id="response-method" name="responseMethod">
+
+                            <option value="Email">Email</option>
+
+                            <option value="Either is fine" selected>
+                                Either is fine
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="submit-button">
+                        Send My Message <span>→</span>
+                    </button>
+
+                    <!-- Form Feedback -->
+                    <p id="form-feedback"
+                       class="form-feedback"
+                       role="status"
+                       aria-live="polite">
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Stephen Amuzu. All rights reserved.</p>
+    </footer>
+
+
+    <!-- EmailJS Library -->
+    <script
+        type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js">
+    </script>
+
+    <!-- Website JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
